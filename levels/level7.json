@@ -1,0 +1,407 @@
+{
+"name": "Unlock the Ceiling",
+"description": "Activate the buttons below to clear a path upward. Each press opens the ceiling one step at a time.",
+"entities": [
+{
+"type": "player",
+"x": 80,
+"y": 500,
+"playerNumber": 1,
+"comment": "Player 1 starts bottom-left",
+"tag": "spawn-left"
+},
+{
+"type": "player",
+"x": 650,
+"y": 50,
+"playerNumber": 2,
+"comment": "Player 2 starts bottom-left with Player 1",
+"tag": "spawn-left"
+},
+
+{
+"type": "wall",
+"x": 0,
+"y": 0,
+"width": 20,
+"height": 600,
+"comment": "Left boundary wall"
+},
+{
+"type": "wall",
+"x": 780,
+"y": 0,
+"width": 20,
+"height": 600,
+"comment": "Right boundary wall"
+},
+{
+"type": "wall",
+"x": 0,
+"y": 560,
+"width": 800,
+"height": 40,
+"comment": "Ground floor"
+},
+
+{
+"type": "platform",
+"id": "platform1",
+"x": 120,
+"y": 0,
+"width": 20,
+"height": 120,
+"positionA": { "x": 120, "y": 0 },
+"positionB": { "x": 120, "y": -150 },
+"comment": "Ceiling segment 1 - removed by first button"
+},
+{
+"type": "platform",
+"id": "platform2",
+"x": 240,
+"y": 0,
+"width": 20,
+"height": 120,
+"positionA": { "x": 240, "y": 0 },
+"positionB": { "x": 240, "y": -150 },
+"comment": "Ceiling segment 2 - removed by second button"
+},
+{
+"type": "platform",
+"id": "platform3",
+"x": 360,
+"y": 0,
+"width": 20,
+"height": 120,
+"positionA": { "x": 360, "y": 0 },
+"positionB": { "x": 360, "y": -150 },
+"comment": "Ceiling segment 3 - removed by third button"
+},
+{
+"type": "platform",
+"id": "platform4",
+"x": 480,
+"y": 0,
+"width": 20,
+"height": 120,
+"positionA": { "x": 480, "y": 0 },
+"positionB": { "x": 480, "y": -150 },
+"comment": "Ceiling segment 4 - removed by fourth button"
+},
+{
+"type": "platform",
+"id": "platform5",
+"x": 600,
+"y": 0,
+"width": 20,
+"height": 120,
+"positionA": { "x": 600, "y": 0 },
+"positionB": { "x": 600, "y": -150 },
+"comment": "Ceiling segment 5 - removed by fifth button"
+},
+
+{
+"type": "button",
+"x": 160,
+"y": 460,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "1 Button"
+},
+{
+"type": "button",
+"x": 230,
+"y": 460,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "1 Button"
+},
+{
+"type": "button",
+"x": 300,
+"y": 460,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "1 Button"
+},
+{
+"type": "button",
+"x": 370,
+"y": 460,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "1 Button"
+},
+{
+"type": "button",
+"x": 440,
+"y": 460,
+"width": 30,
+"height": 10,
+"linkedPlatforms": ["platform4"],
+"mechanic": "press-to-activate",
+"comment": "1 Button - p4"
+},
+{
+"type": "button",
+"x": 510,
+"y": 460,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "1 Button"
+},
+{
+"type": "button",
+"x": 580,
+"y": 460,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "Button 4 - clears final ceiling segment"
+},
+{
+"type": "wall",
+"x": 120,
+"y": 470,
+"width": 560,
+"height": 20,
+"comment": "Lowest traversal ledge with buttons"
+},
+{
+"type": "wall",
+"x": 20,
+"y": 410,
+"width": 50,
+"height": 20,
+"comment": "Connect left 1"
+},
+{
+"type": "button",
+"x": 30,
+"y": 400,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "Button connect left 1"
+},
+{
+"type": "wall",
+"x": 730,
+"y": 410,
+"width": 50,
+"height": 20,
+"comment": "Connect right 1"
+},
+{
+"type": "button",
+"x": 740,
+"y": 400,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "Button connect right 1"
+},
+{
+"type": "wall",
+"x": 120,
+"y": 350,
+"width": 560,
+"height": 20,
+"comment": "Middle traversal ledge"
+},
+{
+"type": "button",
+"x": 160,
+"y": 340,
+"width": 30,
+"height": 10,
+"linkedPlatforms": ["platform3"],
+"mechanic": "press-to-activate",
+"comment": "2 Button - p3"
+},
+{
+"type": "button",
+"x": 230,
+"y": 340,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "2 Button"
+},
+{
+"type": "button",
+"x": 300,
+"y": 340,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "2 Button"
+},
+{
+"type": "button",
+"x": 370,
+"y": 340,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "2 Button"
+},
+{
+"type": "button",
+"x": 440,
+"y": 340,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "2 Button"
+},
+{
+"type": "button",
+"x": 510,
+"y": 340,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "2 Button"
+},
+{
+"type": "button",
+"x": 580,
+"y": 340,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "2 Button"
+},
+{
+"type": "wall",
+"x": 20,
+"y": 290,
+"width": 50,
+"height": 20,
+"comment": "Connect left 2"
+},
+{
+"type": "button",
+"x": 30,
+"y": 280,
+"width": 30,
+"height": 10,
+"linkedPlatforms": ["platform2"],
+"mechanic": "press-to-activate",
+"comment": "Button connect left 2 - p2"
+},
+{
+"type": "wall",
+"x": 730,
+"y": 290,
+"width": 50,
+"height": 20,
+"comment": "Connect right 2"
+},
+{
+"type": "button",
+"x": 740,
+"y": 280,
+"width": 30,
+"height": 10,
+"linkedPlatforms": ["platform1"],
+"mechanic": "press-to-activate",
+"comment": "Button connect right 2 - p1"
+},
+{
+"type": "wall",
+"x": 120,
+"y": 230,
+"width": 560,
+"height": 20,
+"comment": "Upper traversal ledge"
+},
+{
+"type": "button",
+"x": 160,
+"y": 220,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "3 Button"
+},
+{
+"type": "button",
+"x": 230,
+"y": 220,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "3 Button"
+},
+{
+"type": "button",
+"x": 300,
+"y": 220,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "3 Button"
+},
+{
+"type": "button",
+"x": 370,
+"y": 220,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "3 Button"
+},
+{
+"type": "button",
+"x": 440,
+"y": 220,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "3 Button"
+},
+{
+"type": "button",
+"x": 510,
+"y": 220,
+"width": 30,
+"height": 10,
+"mechanic": "press-to-activate",
+"comment": "3 Button"
+},
+{
+"type": "button",
+"x": 580,
+"y": 220,
+"width": 30,
+"height": 10,
+"linkedPlatforms": ["platform5"],
+"mechanic": "press-to-activate",
+"comment": "3 Button - p5"
+},
+{
+"type": "wall",
+"x": 120,
+"y": 110,
+"width": 680,
+"height": 20,
+"comment": "Top jail ledge"
+},
+{
+"type": "goal",
+"x": 700,
+"y": 510,
+"width": 50,
+"height": 50,
+"comment": "Goal unlocked once ceiling is cleared",
+"tag": "victory-zone"
+}
+]
+}

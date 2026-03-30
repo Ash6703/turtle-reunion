@@ -1,0 +1,144 @@
+{
+  "name": "Timing Challenge",
+  "description": "Perfect timing is key to success",
+  "entities": [
+    {
+      "type": "player",
+      "x": 50,
+      "y": 500,
+      "playerNumber": 1,
+      "comment": "Blue turtle - controls timing"
+    },
+    {
+      "type": "player",
+      "x": 700,
+      "y": 500,
+      "playerNumber": 2,
+      "comment": "Green turtle - rides platforms"
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 550,
+      "width": 800,
+      "height": 50
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 600
+    },
+    {
+      "type": "wall",
+      "x": 780,
+      "y": 0,
+      "width": 20,
+      "height": 600
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 0,
+      "width": 800,
+      "height": 20
+    },
+    {
+      "type": "wall",
+      "x": 150,
+      "y": 450,
+      "width": 100,
+      "height": 20,
+      "comment": "Starting platform"
+    },
+    {
+      "type": "wall",
+      "x": 550,
+      "y": 450,
+      "width": 100,
+      "height": 20,
+      "comment": "Right platform"
+    },
+    {
+      "type": "wall",
+      "x": 150,
+      "y": 300,
+      "width": 100,
+      "height": 20,
+      "comment": "Above starting platform"
+    },
+    {
+      "type": "wall",
+      "x": 550,
+      "y": 300,
+      "width": 100,
+      "height": 20,
+      "comment": "Above right platform"
+    },
+    {
+      "type": "wall",
+      "x": 350,
+      "y": 200,
+      "width": 100,
+      "height": 20,
+      "comment": "Goal platform"
+    },
+    {
+      "type": "lava",
+      "x": 270,
+      "y": 530,
+      "width": 260,
+      "height": 20,
+      "comment": "Lava gap - use platforms to cross"
+    },
+    {
+      "type": "button",
+      "x": 175,
+      "y": 440,
+      "width": 50,
+      "height": 10,
+      "linkedPlatforms": ["moving-platform1"],
+      "comment": "Controls first platform"
+    },
+    {
+      "type": "button",
+      "x": 575,
+      "y": 440,
+      "width": 50,
+      "height": 10,
+      "linkedPlatforms": ["moving-platform2"],
+      "comment": "Controls second platform"
+    },
+    {
+      "type": "platform",
+      "id": "moving-platform1",
+      "x": 280,
+      "y": 400,
+      "width": 80,
+      "height": 20,
+      "positionA": { "x": 280, "y": 400 },
+      "positionB": { "x": 280, "y": 300 },
+      "comment": "First moving platform"
+    },
+    {
+      "type": "platform",
+      "id": "moving-platform2",
+      "x": 440,
+      "y": 400,
+      "width": 80,
+      "height": 20,
+      "positionA": { "x": 440, "y": 400 },
+      "positionB": { "x": 440, "y": 300 },
+      "comment": "Second moving platform"
+    },
+    {
+      "type": "goal",
+      "x": 375,
+      "y": 150,
+      "width": 50,
+      "height": 50,
+      "comment": "Final destination"
+    }
+  ]
+}

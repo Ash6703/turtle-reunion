@@ -1,0 +1,145 @@
+{
+  "name": "Split Paths",
+  "description": "Each player takes a different route to reach the goal",
+  "entities": [
+    {
+      "type": "player",
+      "x": 700,
+      "y": 500,
+      "playerNumber": 1,
+      "comment": "Blue turtle - takes left path"
+    },
+    {
+      "type": "player",
+      "x": 50,
+      "y": 500,
+      "playerNumber": 2,
+      "comment": "Green turtle - takes right path"
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 550,
+      "width": 800,
+      "height": 50,
+      "comment": "Ground"
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 600
+    },
+    {
+      "type": "wall",
+      "x": 780,
+      "y": 0,
+      "width": 20,
+      "height": 600
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 0,
+      "width": 800,
+      "height": 20
+    },
+    {
+      "type": "wall",
+      "x": 380,
+      "y": 300,
+      "width": 40,
+      "height": 250,
+      "comment": "Central divider wall"
+    },
+    {
+      "type": "wall",
+      "x": 100,
+      "y": 450,
+      "width": 120,
+      "height": 20,
+      "comment": "Left platform"
+    },
+    {
+      "type": "wall",
+      "x": 580,
+      "y": 450,
+      "width": 120,
+      "height": 20,
+      "comment": "Right platform"
+    },
+    {
+      "type": "wall",
+      "x": 150,
+      "y": 350,
+      "width": 80,
+      "height": 20,
+      "comment": "Left upper platform"
+    },
+    {
+      "type": "wall",
+      "x": 570,
+      "y": 350,
+      "width": 80,
+      "height": 20,
+      "comment": "Right upper platform"
+    },
+    {
+      "type": "wall",
+      "x": 300,
+      "y": 200,
+      "width": 200,
+      "height": 20,
+      "comment": "Goal platform"
+    },
+    {
+      "type": "button",
+      "x": 160,
+      "y": 340,
+      "width": 60,
+      "height": 10,
+      "linkedPlatforms": ["left-bridge"],
+      "comment": "Left button"
+    },
+    {
+      "type": "button",
+      "x": 580,
+      "y": 340,
+      "width": 60,
+      "height": 10,
+      "linkedPlatforms": ["right-bridge"],
+      "comment": "Right button"
+    },
+    {
+      "type": "platform",
+      "id": "left-bridge",
+      "x": 250,
+      "y": 280,
+      "width": 80,
+      "height": 20,
+      "positionA": { "x": 250, "y": 280 },
+      "positionB": { "x": 250, "y": 240 },
+      "comment": "Left bridge to goal"
+    },
+    {
+      "type": "platform",
+      "id": "right-bridge",
+      "x": 470,
+      "y": 280,
+      "width": 80,
+      "height": 20,
+      "positionA": { "x": 470, "y": 280 },
+      "positionB": { "x": 470, "y": 240 },
+      "comment": "Right bridge to goal"
+    },
+    {
+      "type": "goal",
+      "x": 375,
+      "y": 150,
+      "width": 50,
+      "height": 50,
+      "comment": "Both players must reach here"
+    }
+  ]
+}

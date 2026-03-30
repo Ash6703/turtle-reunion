@@ -1,0 +1,134 @@
+{
+  "name": "Simple Cooperation",
+  "description": "A straightforward cooperative level that actually works",
+  "entities": [
+    {
+      "type": "player",
+      "x": 700,
+      "y": 500,
+      "playerNumber": 1,
+      "comment": "Player 1 starts here"
+    },
+    {
+      "type": "player",
+      "x": 50,
+      "y": 500,
+      "playerNumber": 2,
+      "comment": "Player 2 starts here"
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 550,
+      "width": 800,
+      "height": 50,
+      "comment": "Ground"
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 600
+    },
+    {
+      "type": "wall",
+      "x": 780,
+      "y": 0,
+      "width": 20,
+      "height": 600
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 0,
+      "width": 800,
+      "height": 20
+    },
+    {
+      "type": "wall",
+      "x": 200,
+      "y": 450,
+      "width": 100,
+      "height": 20,
+      "comment": "Left platform"
+    },
+    {
+      "type": "wall",
+      "x": 500,
+      "y": 450,
+      "width": 100,
+      "height": 20,
+      "comment": "Right platform"
+    },
+    {
+      "type": "wall",
+      "x": 350,
+      "y": 300,
+      "width": 100,
+      "height": 20,
+      "comment": "Upper platform"
+    },
+    {
+      "type": "lava",
+      "x": 320,
+      "y": 530,
+      "width": 160,
+      "height": 20,
+      "comment": "Lava pit in center"
+    },
+    {
+      "type": "block",
+      "x": 150,
+      "y": 510,
+      "width": 40,
+      "height": 40,
+      "comment": "Pushable block"
+    },
+    {
+      "type": "block",
+      "x": 650,
+      "y": 510,
+      "width": 40,
+      "height": 40,
+      "comment": "Another pushable block"
+    },
+    {
+      "type": "button",
+      "x": 225,
+      "y": 440,
+      "width": 50,
+      "height": 10,
+      "linkedPlatforms": ["platform1"],
+      "comment": "Button controls platform"
+    },
+    {
+      "type": "button",
+      "x": 525,
+      "y": 440,
+      "width": 50,
+      "height": 10,
+      "linkedPlatforms": ["platform1"],
+      "comment": "Second button also controls platform"
+    },
+    {
+      "type": "platform",
+      "id": "platform1",
+      "x": 350,
+      "y": 400,
+      "width": 100,
+      "height": 20,
+      "positionA": { "x": 350, "y": 400 },
+      "positionB": { "x": 350, "y": 250 },
+      "comment": "Moving platform - goes up when button pressed"
+    },
+    {
+      "type": "goal",
+      "x": 375,
+      "y": 200,
+      "width": 50,
+      "height": 50,
+      "comment": "Goal area - both players must reach"
+    }
+  ]
+}

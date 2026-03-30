@@ -1,0 +1,6 @@
+node_modules/
+.claude
+__MACOSX
+.playwright-mcp
+.idea
+CLAUDE.md

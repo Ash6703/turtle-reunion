@@ -1,0 +1,294 @@
+{
+  "name": "Grand Finale",
+  "description": "The ultimate cooperative challenge",
+  "entities": [
+    {
+      "type": "player",
+      "x": 50,
+      "y": 500,
+      "playerNumber": 1,
+      "comment": "Blue turtle - final challenge"
+    },
+    {
+      "type": "player",
+      "x": 700,
+      "y": 500,
+      "playerNumber": 2,
+      "comment": "Green turtle - final challenge"
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 550,
+      "width": 800,
+      "height": 50
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 600
+    },
+    {
+      "type": "wall",
+      "x": 780,
+      "y": 0,
+      "width": 20,
+      "height": 600
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 0,
+      "width": 800,
+      "height": 20
+    },
+    {
+      "type": "wall",
+      "x": 100,
+      "y": 450,
+      "width": 80,
+      "height": 20,
+      "comment": "Start platform left"
+    },
+    {
+      "type": "wall",
+      "x": 620,
+      "y": 450,
+      "width": 80,
+      "height": 20,
+      "comment": "Start platform right"
+    },
+    {
+      "type": "wall",
+      "x": 200,
+      "y": 380,
+      "width": 100,
+      "height": 20,
+      "comment": "Mid platform left"
+    },
+    {
+      "type": "wall",
+      "x": 500,
+      "y": 380,
+      "width": 100,
+      "height": 20,
+      "comment": "Mid platform right"
+    },
+    {
+      "type": "wall",
+      "x": 350,
+      "y": 300,
+      "width": 100,
+      "height": 20,
+      "comment": "Central platform"
+    },
+    {
+      "type": "wall",
+      "x": 150,
+      "y": 220,
+      "width": 80,
+      "height": 20,
+      "comment": "Upper left platform"
+    },
+    {
+      "type": "wall",
+      "x": 570,
+      "y": 220,
+      "width": 80,
+      "height": 20,
+      "comment": "Upper right platform"
+    },
+    {
+      "type": "wall",
+      "x": 300,
+      "y": 140,
+      "width": 200,
+      "height": 20,
+      "comment": "Final platform"
+    },
+    {
+      "type": "lava",
+      "x": 200,
+      "y": 530,
+      "width": 400,
+      "height": 20,
+      "comment": "Central lava pit"
+    },
+    {
+      "type": "lava",
+      "x": 320,
+      "y": 430,
+      "width": 160,
+      "height": 20,
+      "comment": "Upper lava pit"
+    },
+    {
+      "type": "block",
+      "x": 120,
+      "y": 410,
+      "width": 40,
+      "height": 40,
+      "comment": "Block 1"
+    },
+    {
+      "type": "block",
+      "x": 160,
+      "y": 410,
+      "width": 40,
+      "height": 40,
+      "comment": "Block 2"
+    },
+    {
+      "type": "block",
+      "x": 640,
+      "y": 410,
+      "width": 40,
+      "height": 40,
+      "comment": "Block 3"
+    },
+    {
+      "type": "block",
+      "x": 220,
+      "y": 340,
+      "width": 40,
+      "height": 40,
+      "comment": "Block 4"
+    },
+    {
+      "type": "block",
+      "x": 540,
+      "y": 340,
+      "width": 40,
+      "height": 40,
+      "comment": "Block 5"
+    },
+    {
+      "type": "button",
+      "x": 130,
+      "y": 440,
+      "width": 50,
+      "height": 10,
+      "linkedPlatforms": ["bridge1"],
+      "comment": "Button 1"
+    },
+    {
+      "type": "button",
+      "x": 640,
+      "y": 440,
+      "width": 50,
+      "height": 10,
+      "linkedPlatforms": ["bridge2"],
+      "comment": "Button 2"
+    },
+    {
+      "type": "button",
+      "x": 230,
+      "y": 370,
+      "width": 50,
+      "height": 10,
+      "linkedPlatforms": ["elevator1"],
+      "comment": "Button 3"
+    },
+    {
+      "type": "button",
+      "x": 520,
+      "y": 370,
+      "width": 50,
+      "height": 10,
+      "linkedPlatforms": ["elevator2"],
+      "comment": "Button 4"
+    },
+    {
+      "type": "lever",
+      "x": 380,
+      "y": 260,
+      "width": 20,
+      "height": 40,
+      "linkedPlatforms": ["final-elevator"],
+      "comment": "Central lever"
+    },
+    {
+      "type": "lever",
+      "x": 180,
+      "y": 180,
+      "width": 20,
+      "height": 40,
+      "linkedPlatforms": ["final-elevator"],
+      "comment": "Left lever"
+    },
+    {
+      "type": "lever",
+      "x": 590,
+      "y": 180,
+      "width": 20,
+      "height": 40,
+      "linkedPlatforms": ["final-elevator"],
+      "comment": "Right lever"
+    },
+    {
+      "type": "platform",
+      "id": "bridge1",
+      "x": 300,
+      "y": 480,
+      "width": 80,
+      "height": 20,
+      "positionA": { "x": 300, "y": 480 },
+      "positionB": { "x": 300, "y": 450 },
+      "comment": "Left bridge"
+    },
+    {
+      "type": "platform",
+      "id": "bridge2",
+      "x": 420,
+      "y": 480,
+      "width": 80,
+      "height": 20,
+      "positionA": { "x": 420, "y": 480 },
+      "positionB": { "x": 420, "y": 450 },
+      "comment": "Right bridge"
+    },
+    {
+      "type": "platform",
+      "id": "elevator1",
+      "x": 250,
+      "y": 350,
+      "width": 80,
+      "height": 20,
+      "positionA": { "x": 250, "y": 350 },
+      "positionB": { "x": 250, "y": 270 },
+      "comment": "Left elevator"
+    },
+    {
+      "type": "platform",
+      "id": "elevator2",
+      "x": 470,
+      "y": 350,
+      "width": 80,
+      "height": 20,
+      "positionA": { "x": 470, "y": 350 },
+      "positionB": { "x": 470, "y": 270 },
+      "comment": "Right elevator"
+    },
+    {
+      "type": "platform",
+      "id": "final-elevator",
+      "x": 300,
+      "y": 200,
+      "width": 200,
+      "height": 20,
+      "positionA": { "x": 300, "y": 200 },
+      "positionB": { "x": 300, "y": 170 },
+      "comment": "Final elevator to victory"
+    },
+    {
+      "type": "goal",
+      "x": 375,
+      "y": 90,
+      "width": 50,
+      "height": 50,
+      "comment": "Victory! You completed all levels!"
+    }
+  ]
+}
