@@ -1,0 +1,148 @@
+{
+  "name": "Lever Master",
+  "description": "Use levers to control multiple platforms",
+  "entities": [
+    {
+      "type": "player",
+      "x": 700,
+      "y": 500,
+      "playerNumber": 1,
+      "comment": "Blue turtle"
+    },
+    {
+      "type": "player",
+      "x": 50,
+      "y": 500,
+      "playerNumber": 2,
+      "comment": "Green turtle"
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 550,
+      "width": 800,
+      "height": 50
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 600
+    },
+    {
+      "type": "wall",
+      "x": 780,
+      "y": 0,
+      "width": 20,
+      "height": 600
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 0,
+      "width": 800,
+      "height": 20
+    },
+    {
+      "type": "wall",
+      "x": 150,
+      "y": 450,
+      "width": 80,
+      "height": 20,
+      "comment": "Left platform"
+    },
+    {
+      "type": "wall",
+      "x": 570,
+      "y": 450,
+      "width": 80,
+      "height": 20,
+      "comment": "Right platform"
+    },
+    {
+      "type": "wall",
+      "x": 300,
+      "y": 350,
+      "width": 200,
+      "height": 20,
+      "comment": "Central platform"
+    },
+    {
+      "type": "wall",
+      "x": 350,
+      "y": 150,
+      "width": 100,
+      "height": 20,
+      "comment": "Goal platform"
+    },
+    {
+      "type": "lever",
+      "x": 170,
+      "y": 410,
+      "width": 20,
+      "height": 40,
+      "linkedPlatforms": ["platform1"],
+      "comment": "Left lever - controls left elevator"
+    },
+    {
+      "type": "lever",
+      "x": 590,
+      "y": 410,
+      "width": 20,
+      "height": 40,
+      "linkedPlatforms": ["platform2"],
+      "comment": "Right lever - controls right elevator"
+    },
+    {
+      "type": "lever",
+      "x": 390,
+      "y": 310,
+      "width": 20,
+      "height": 40,
+      "linkedPlatforms": ["platform3"],
+      "comment": "Central lever - controls final elevator"
+    },
+    {
+      "type": "platform",
+      "id": "platform1",
+      "x": 250,
+      "y": 400,
+      "width": 80,
+      "height": 20,
+      "positionA": { "x": 250, "y": 400 },
+      "positionB": { "x": 250, "y": 320 },
+      "comment": "Left elevator"
+    },
+    {
+      "type": "platform",
+      "id": "platform2",
+      "x": 470,
+      "y": 400,
+      "width": 80,
+      "height": 20,
+      "positionA": { "x": 470, "y": 400 },
+      "positionB": { "x": 470, "y": 320 },
+      "comment": "Right elevator"
+    },
+    {
+      "type": "platform",
+      "id": "platform3",
+      "x": 350,
+      "y": 250,
+      "width": 100,
+      "height": 20,
+      "positionA": { "x": 350, "y": 250 },
+      "positionB": { "x": 350, "y": 180 },
+      "comment": "Final elevator to goal"
+    },
+    {
+      "type": "goal",
+      "x": 375,
+      "y": 100,
+      "width": 50,
+      "height": 50,
+      "comment": "Goal at the top"
+    }
+  ]
+}

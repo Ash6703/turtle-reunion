@@ -1,0 +1,172 @@
+{
+  "name": "The Maze",
+  "description": "Navigate through a simple maze together",
+  "entities": [
+    {
+      "type": "player",
+      "x": 50,
+      "y": 500,
+      "playerNumber": 1,
+      "comment": "Blue turtle - starts at entrance"
+    },
+    {
+      "type": "player",
+      "x": 100,
+      "y": 500,
+      "playerNumber": 2,
+      "comment": "Green turtle - starts at entrance"
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 550,
+      "width": 800,
+      "height": 50
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 600
+    },
+    {
+      "type": "wall",
+      "x": 780,
+      "y": 0,
+      "width": 20,
+      "height": 600
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 0,
+      "width": 800,
+      "height": 20
+    },
+    {
+      "type": "wall",
+      "x": 20,
+      "y": 450,
+      "width": 50,
+      "height": 20,
+      "comment": "Step left 1"
+    },
+    {
+      "type": "wall",
+      "x": 150,
+      "y": 400,
+      "width": 20,
+      "height": 150,
+      "comment": "Maze wall 1"
+    },
+    {
+      "type": "wall",
+      "x": 250,
+      "y": 450,
+      "width": 20,
+      "height": 100,
+      "comment": "Maze wall 2"
+    },
+    {
+      "type": "wall",
+      "x": 350,
+      "y": 350,
+      "width": 20,
+      "height": 200,
+      "comment": "Maze wall 3"
+    },
+    {
+      "type": "wall",
+      "x": 450,
+      "y": 450,
+      "width": 20,
+      "height": 100,
+      "comment": "Maze wall 4"
+    },
+    {
+      "type": "wall",
+      "x": 550,
+      "y": 300,
+      "width": 20,
+      "height": 250,
+      "comment": "Maze wall 5"
+    },
+    {
+      "type": "wall",
+      "x": 70,
+      "y": 220,
+      "width": 50,
+      "height": 20,
+      "comment": "Horizontal wall 1"
+    },
+    {
+      "type": "wall",
+      "x": 200,
+      "y": 300,
+      "width": 100,
+      "height": 20,
+      "comment": "Horizontal wall 2"
+    },
+    {
+      "type": "wall",
+      "x": 240,
+      "y": 150,
+      "width": 150,
+      "height": 20,
+      "comment": "Horizontal wall 3"
+    },
+    {
+      "type": "wall",
+      "x": 500,
+      "y": 250,
+      "width": 70,
+      "height": 20,
+      "comment": "Horizontal wall 4"
+    },
+    {
+      "type": "lava",
+      "x": 180,
+      "y": 530,
+      "width": 60,
+      "height": 20,
+      "comment": "Lava trap 1"
+    },
+    {
+      "type": "lava",
+      "x": 380,
+      "y": 530,
+      "width": 60,
+      "height": 20,
+      "comment": "Lava trap 2"
+    },
+    {
+      "type": "button",
+      "x": 600,
+      "y": 520,
+      "width": 50,
+      "height": 10,
+      "linkedPlatforms": ["exit-platform"],
+      "comment": "Button to open exit"
+    },
+    {
+      "type": "platform",
+      "id": "exit-platform",
+      "x": 650,
+      "y": 400,
+      "width": 80,
+      "height": 20,
+      "positionA": { "x": 650, "y": 400 },
+      "positionB": { "x": 650, "y": 250 },
+      "comment": "Exit elevator"
+    },
+    {
+      "type": "goal",
+      "x": 675,
+      "y": 200,
+      "width": 50,
+      "height": 50,
+      "comment": "Exit of the maze"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "name": "Block Puzzles",
+  "description": "Learn to use blocks and work with multiple platforms",
+  "entities": [
+    {
+      "type": "player",
+      "x": 700,
+      "y": 500,
+      "playerNumber": 1,
+      "comment": "Blue turtle starts on left",
+      "tag": "spawn-left"
+    },
+    {
+      "type": "player",
+      "x": 50,
+      "y": 500,
+      "playerNumber": 2,
+      "comment": "Green turtle starts on right",
+      "tag": "spawn-right"
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 550,
+      "width": 800,
+      "height": 50,
+      "comment": "Ground floor"
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 600,
+      "comment": "Left boundary"
+    },
+    {
+      "type": "wall",
+      "x": 780,
+      "y": 0,
+      "width": 20,
+      "height": 600,
+      "comment": "Right boundary"
+    },
+    {
+      "type": "wall",
+      "x": 0,
+      "y": 0,
+      "width": 800,
+      "height": 20,
+      "comment": "Ceiling"
+    },
+    {
+      "type": "wall",
+      "x": 150,
+      "y": 450,
+      "width": 80,
+      "height": 20,
+      "comment": "Left platform"
+    },
+    {
+      "type": "wall",
+      "x": 570,
+      "y": 450,
+      "width": 80,
+      "height": 20,
+      "comment": "Right platform"
+    },
+    {
+      "type": "wall",
+      "x": 300,
+      "y": 350,
+      "width": 200,
+      "height": 20,
+      "comment": "Central upper platform"
+    },
+    {
+      "type": "lava",
+      "x": 250,
+      "y": 530,
+      "width": 300,
+      "height": 20,
+      "comment": "Central lava pit - avoid this!"
+    },
+    {
+      "type": "block",
+      "x": 100,
+      "y": 510,
+      "width": 40,
+      "height": 40,
+      "comment": "Block for left button"
+    },
+    {
+      "type": "block",
+      "x": 660,
+      "y": 510,
+      "width": 40,
+      "height": 40,
+      "comment": "Block for right button"
+    },
+    {
+      "type": "block",
+      "x": 180,
+      "y": 410,
+      "width": 40,
+      "height": 40,
+      "comment": "Block on left platform"
+    },
+    {
+      "type": "button",
+      "x": 160,
+      "y": 440,
+      "width": 60,
+      "height": 10,
+      "linkedPlatforms": ["platform1"],
+      "comment": "Left button - needs block or player",
+      "mechanic": "weight-activated"
+    },
+    {
+      "type": "button",
+      "x": 580,
+      "y": 440,
+      "width": 60,
+      "height": 10,
+      "linkedPlatforms": ["platform2"],
+      "comment": "Right button - needs block or player",
+      "mechanic": "weight-activated"
+    },
+    {
+      "type": "lever",
+      "x": 390,
+      "y": 310,
+      "width": 20,
+      "height": 40,
+      "linkedPlatforms": ["platform3"],
+      "comment": "Central lever - toggles final platform",
+      "mechanic": "manual-toggle"
+    },
+    {
+      "type": "platform",
+      "id": "platform1",
+      "x": 250,
+      "y": 480,
+      "width": 100,
+      "height": 20,
+      "positionA": { "x": 250, "y": 480 },
+      "positionB": { "x": 250, "y": 400 },
+      "comment": "Left bridge platform"
+    },
+    {
+      "type": "platform",
+      "id": "platform2",
+      "x": 450,
+      "y": 480,
+      "width": 100,
+      "height": 20,
+      "positionA": { "x": 450, "y": 480 },
+      "positionB": { "x": 450, "y": 400 },
+      "comment": "Right bridge platform"
+    },
+    {
+      "type": "platform",
+      "id": "platform3",
+      "x": 350,
+      "y": 300,
+      "width": 100,
+      "height": 20,
+      "positionA": { "x": 350, "y": 300 },
+      "positionB": { "x": 350, "y": 200 },
+      "comment": "Final elevator to goal"
+    },
+    {
+      "type": "goal",
+      "x": 375,
+      "y": 150,
+      "width": 50,
+      "height": 50,
+      "comment": "Goal area - both turtles must reach",
+      "tag": "victory-zone"
+    }
+  ]
+}
